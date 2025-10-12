@@ -5,9 +5,8 @@
 ## Overview
 ![Abstract](visualize/structure.png)
 ## Updates
-
-[2025-09-05] The proposed RIVIR dataset is available
-[2025-09-07] The testing code for RIVIR is available
+[2025-10-12] The testing code for ACDIS is available
+[2025-10-12] The proposed ASIS dataset is available
 
 
 ## Clone the Repository
