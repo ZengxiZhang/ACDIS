@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: attention_package
+Version: 0.2
+Summary: attention layer
+Author: Saurus
+Author-email: jia1saurus@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: summary
