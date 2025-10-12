@@ -30,18 +30,17 @@ sh install.sh
 
 ## Parameters Download
 
-Download the pre-trained enhancement model and put it in 1_alignment/enhancement/snapshot, :
-  - [Google Drive](https://drive.google.com/drive/folders/1dXiR6XMNmEcMQ-7jBU8ZBFCXlABA6b30?usp=sharing)
-  - [Baidu Yun](https://pan.baidu.com/s/12oKku8Hjpx-byz9ZCXvbAw?pwd=9ean)
+Download the pre-trained enhancement model and put it in 1_alignment/enhancement/snapshot/:
+  - [Google Drive](https://drive.google.com/file/d/1_eW4rjm_xaOn6AcnTdgTkZ1lghXk37mE/view?usp=sharing)
+  - [Baidu Yun](https://pan.baidu.com/s/19X47apO4wgS9Biy1NGm2VA?pwd=d782)
 
-Download the pre-trained alignment model and put it in 1_alignment/snapshot, :
-  - [Google Drive](https://drive.google.com/drive/folders/1dXiR6XMNmEcMQ-7jBU8ZBFCXlABA6b30?usp=sharing)
-  - [Baidu Yun](https://pan.baidu.com/s/12oKku8Hjpx-byz9ZCXvbAw?pwd=9ean)
+Download the pre-trained alignment model and put it in 1_alignment/snapshot/:
+  - [Google Drive](https://drive.google.com/file/d/1awDztH70PLSgkx61fgCJnvheqR117xxS/view?usp=sharing)
+  - [Baidu Yun](https://pan.baidu.com/s/1LSkufaRiWqDXY6b1yhpmJA?pwd=ng2l)
 
-Download the pre-trained composition model and put it in 2_composition/snapshot/snapshot, :
-  - [Google Drive](https://drive.google.com/drive/folders/1dXiR6XMNmEcMQ-7jBU8ZBFCXlABA6b30?usp=sharing)
-  - [Baidu Yun](https://pan.baidu.com/s/12oKku8Hjpx-byz9ZCXvbAw?pwd=9ean)
-
+Download the pre-trained composition model and put it in 2_composition/model/:
+  - [Google Drive](https://drive.google.com/file/d/1pCvir2n30Hq4nbPZXnp63UxYXt_1E5rT/view?usp=sharing)
+  - [Baidu Yun](https://pan.baidu.com/s/10VFKJupPe8tJzRRpS1TW0Q?pwd=3ofb)
 
 
 ## Quick Test
@@ -63,8 +62,8 @@ It is worth mentioning that some of the sources of these data come from the Inte
 ![Abstract](visualize/dataset_generation.png)
 We further generate the homography reference of ASIS, the generation process is shown in above figure. (The reference document contains the offset of the endpoint)
 ## Dataset Download
-  - [Google Drive](https://drive.google.com/drive/folders/1elN000V9ij90-n8t9j5i4y065T376wBr?usp=drive_link)
-
+  - [Google Drive](https://drive.google.com/file/d/1YUhftGg9xip5Ff7qxtSo30fdnANXos1j/view?usp=sharing)
+  - [Baidu Yun](https://pan.baidu.com/s/1pzxIGRQI9vA4DZH8aXzZAw?pwd=6a1d)
 ## Citation
 If you find our work useful in your research, please cite our paper:
 ```
